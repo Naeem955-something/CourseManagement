@@ -6,6 +6,14 @@ Supports CRUD operations, course enrollment, faculty assignments, and search/rep
 
 ---
 
+## 🎬 Demo Video
+
+[![▶ Watch the full demo video](media/CourseManagement_poster.png)](media/CourseManagement_Showcase.mp4)
+
+▶️ **[Watch the full demo video (≈2 min, AI-narrated)](media/CourseManagement_Showcase.mp4)**
+
+---
+
 ## ✨ Features
 
 ### 👩‍🎓 Student
