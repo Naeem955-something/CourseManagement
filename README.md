@@ -8,9 +8,9 @@ Supports CRUD operations, course enrollment, faculty assignments, and search/rep
 
 ## 🎬 Demo Video
 
-![CourseManagement demo preview](media/CourseManagement_demo.gif)
+![](https://github.com/user-attachments/assets/da855429-64fd-40bb-8a61-434b469bba6c)
 
-▶️ **[Watch the full demo video (≈2 min, AI-narrated)](media/CourseManagement_Showcase.mp4)**
+▶️ **[Download the full-quality video (MP4)](media/CourseManagement_Showcase.mp4)**
 
 ---
 
